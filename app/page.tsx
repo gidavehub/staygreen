@@ -135,12 +135,12 @@ export default function Home() {
         </div>
 
         <div className="container mx-auto px-6 md:px-12 relative z-10 flex flex-col justify-center h-full">
-          <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 leading-tight max-w-5xl hero-text drop-shadow-[0_0_15px_rgba(0,0,0,0.5)] mt-20">
+          <h1 className="font-serif text-4xl md:text-6xl lg:text-8xl font-bold text-white mb-6 leading-tight max-w-5xl hero-text drop-shadow-[0_0_15px_rgba(0,0,0,0.5)] mt-20">
             Cultivating the Future
             <br />
             of West Africa
           </h1>
-          <p className="text-xl md:text-2xl text-white/90 max-w-2xl font-light mb-10 hero-text">
+          <p className="text-lg md:text-2xl text-white/90 max-w-2xl font-light mb-10 hero-text">
             Transforming The Gambia into a global agricultural export powerhouse through climate-adaptive technology and massive infrastructure.
           </p>
           <div className="hero-text">
@@ -157,22 +157,22 @@ export default function Home() {
       {/* Vision & Mission */}
       <section className="py-32 overflow-hidden bg-white" id="vision">
         <div className="container mx-auto px-6 md:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-16 items-center">
             <div className="slide-left">
-              <span className="text-staygreen-accent font-semibold tracking-widest uppercase text-sm mb-4 block">
+              <span className="text-staygreen-accent font-semibold tracking-widest uppercase text-xs md:text-sm mb-4 block">
                 The Vision
               </span>
-              <h2 className="font-serif text-4xl md:text-6xl text-staygreen-dark font-bold mb-8 leading-tight">
+              <h2 className="font-serif text-3xl md:text-5xl lg:text-6xl text-staygreen-dark font-bold mb-6 md:mb-8 leading-tight">
                 An Agricultural Empire
               </h2>
-              <p className="text-xl text-staygreen-dark/70 font-light mb-6">
+              <p className="text-lg md:text-xl text-staygreen-dark/70 font-light mb-6">
                 Securing the regional food supply while aggressively competing in the global export market.
               </p>
               <p className="text-lg text-staygreen-dark/60 leading-relaxed font-light">
                 We are shifting the region from subsistence, rain-fed farming into a highly efficient, tech-enabled, and climate-resilient hub. Our comprehensive approach balances advanced agronomy with bold infrastructure development, creating an ecosystem that uplifts the entire agricultural landscape.
               </p>
             </div>
-            <div className="relative h-[600px] w-full rounded-2xl overflow-hidden shadow-2xl slide-right scale-img-wrapper">
+            <div className="relative h-[400px] md:h-[600px] w-full rounded-2xl overflow-hidden shadow-2xl slide-right scale-img-wrapper mt-8 lg:mt-0">
               <Image
                 src="/export.png"
                 alt="Agricultural Export"
@@ -188,14 +188,14 @@ export default function Home() {
       {/* Core Operations (Pillars) */}
       <section className="py-32 bg-staygreen-dark relative overflow-hidden" id="pillars">
         <div className="container mx-auto px-6 md:px-12 relative z-10">
-          <div className="text-center mb-24 max-w-3xl mx-auto reveal-text">
-            <span className="text-staygreen-accent font-semibold tracking-widest uppercase text-sm mb-4 block">
+          <div className="text-center mb-16 md:mb-24 max-w-3xl mx-auto reveal-text">
+            <span className="text-staygreen-accent font-semibold tracking-widest uppercase text-xs md:text-sm mb-4 block">
               Core Operations
             </span>
-            <h2 className="font-serif text-4xl md:text-6xl text-white font-bold mb-6">
+            <h2 className="font-serif text-3xl md:text-5xl lg:text-6xl text-white font-bold mb-6">
               The Four Pillars
             </h2>
-            <p className="text-xl text-white/70 font-light">
+            <p className="text-lg md:text-xl text-white/70 font-light">
               A structured, phased approach to revolutionizing farming.
             </p>
           </div>
@@ -212,10 +212,10 @@ export default function Home() {
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
               </div>
-              <div className="p-8 md:p-12 text-white">
-                <span className="text-staygreen-accent font-bold text-5xl opacity-20 block mb-4">01</span>
-                <h3 className="font-serif text-3xl font-bold mb-4">Climate-Adaptive Genetics</h3>
-                <p className="text-white/70 font-light leading-relaxed text-lg">
+              <div className="p-6 md:p-8 lg:p-12 text-white">
+                <span className="text-staygreen-accent font-bold text-4xl md:text-5xl opacity-20 block mb-4">01</span>
+                <h3 className="font-serif text-2xl md:text-3xl font-bold mb-4">Climate-Adaptive Genetics</h3>
+                <p className="text-white/70 font-light leading-relaxed text-base md:text-lg">
                   Engineering drought and heat-resistant seeds tailored for West African climates. Spearheaded by our CEO, this R&D engine develops proprietary strains for custom growing environments.
                 </p>
               </div>
@@ -232,10 +232,10 @@ export default function Home() {
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
               </div>
-              <div className="p-8 md:p-12 text-white">
-                <span className="text-staygreen-accent font-bold text-5xl opacity-20 block mb-4">02</span>
-                <h3 className="font-serif text-3xl font-bold mb-4">Infrastructure Engineering</h3>
-                <p className="text-white/70 font-light leading-relaxed text-lg">
+              <div className="p-6 md:p-8 lg:p-12 text-white">
+                <span className="text-staygreen-accent font-bold text-4xl md:text-5xl opacity-20 block mb-4">02</span>
+                <h3 className="font-serif text-2xl md:text-3xl font-bold mb-4">Infrastructure Engineering</h3>
+                <p className="text-white/70 font-light leading-relaxed text-base md:text-lg">
                   Moving beyond rain-fed production through 'The 20% Irrigation Initiative'. We are restoring degraded land, managing water at scale, and cultivating safe, sustainable practices.
                 </p>
               </div>
@@ -252,10 +252,10 @@ export default function Home() {
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
               </div>
-              <div className="p-8 md:p-12 text-white">
-                <span className="text-staygreen-accent font-bold text-5xl opacity-20 block mb-4">03</span>
-                <h3 className="font-serif text-3xl font-bold mb-4">B2B Farm Services & AI</h3>
-                <p className="text-white/70 font-light leading-relaxed text-lg">
+              <div className="p-6 md:p-8 lg:p-12 text-white">
+                <span className="text-staygreen-accent font-bold text-4xl md:text-5xl opacity-20 block mb-4">03</span>
+                <h3 className="font-serif text-2xl md:text-3xl font-bold mb-4">B2B Farm Services & AI</h3>
+                <p className="text-white/70 font-light leading-relaxed text-base md:text-lg">
                   Deploying predictive AI for yield and weather forecasting. We provide the financial access, compliance frameworks, and export certifications to unify the regional farming ecosystem.
                 </p>
               </div>
@@ -272,10 +272,10 @@ export default function Home() {
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
               </div>
-              <div className="p-8 md:p-12 text-white">
-                <span className="text-staygreen-accent font-bold text-5xl opacity-20 block mb-4">04</span>
-                <h3 className="font-serif text-3xl font-bold mb-4">Agro-Processing</h3>
-                <p className="text-white/70 font-light leading-relaxed text-lg">
+              <div className="p-6 md:p-8 lg:p-12 text-white">
+                <span className="text-staygreen-accent font-bold text-4xl md:text-5xl opacity-20 block mb-4">04</span>
+                <h3 className="font-serif text-2xl md:text-3xl font-bold mb-4">Agro-Processing</h3>
+                <p className="text-white/70 font-light leading-relaxed text-base md:text-lg">
                   Controlling the value chain from seed to finished product. We manufacture consumer goods locally, reducing food waste and making nutrition accessible while scaling global exports.
                 </p>
               </div>
@@ -298,8 +298,8 @@ export default function Home() {
         </div>
 
         <div className="container mx-auto px-6 md:px-12 relative z-10 text-center">
-          <div className="max-w-4xl mx-auto space-y-16">
-            <h2 className="font-serif text-4xl md:text-6xl text-white font-bold leading-tight reveal-text">
+          <div className="max-w-4xl mx-auto space-y-12 md:space-y-16">
+            <h2 className="font-serif text-3xl md:text-5xl lg:text-6xl text-white font-bold leading-tight reveal-text">
               Market Strategy & Execution
             </h2>
 
@@ -326,11 +326,11 @@ export default function Home() {
         <div className="container mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
 
-            <div className="relative h-[700px] w-full max-w-lg mx-auto lg:mx-0 slide-left">
+            <div className="relative h-[400px] md:h-[600px] lg:h-[700px] w-full max-w-lg mx-auto lg:mx-0 slide-left mb-12 lg:mb-0">
               {/* Decorative Circle */}
-              <div className="absolute -left-12 -top-12 w-64 h-64 rounded-full border border-staygreen-accent/30 -z-10" />
+              <div className="absolute -left-6 md:-left-12 -top-6 md:-top-12 w-48 md:w-64 h-48 md:h-64 rounded-full border border-staygreen-accent/30 -z-10" />
 
-              <div className="relative h-full w-full rounded-full overflow-hidden border-8 border-white shadow-2xl scale-img-wrapper">
+              <div className="relative h-full w-full rounded-full overflow-hidden border-4 md:border-8 border-white shadow-2xl scale-img-wrapper flex-shrink-0">
                 <Image
                   src="/ceo.jpg"
                   alt="Thomas Paco Corredera"
@@ -341,17 +341,17 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="slide-right">
-              <span className="text-staygreen-accent font-semibold tracking-widest uppercase text-sm mb-4 block">
+            <div className="slide-right text-center lg:text-left">
+              <span className="text-staygreen-accent font-semibold tracking-widest uppercase text-xs md:text-sm mb-4 block">
                 Leadership
               </span>
-              <h2 className="font-serif text-4xl md:text-6xl text-staygreen-dark font-bold mb-4 leading-tight">
+              <h2 className="font-serif text-3xl md:text-5xl lg:text-6xl text-staygreen-dark font-bold mb-4 leading-tight">
                 Thomas Paco Corredera
               </h2>
-              <h3 className="text-2xl text-staygreen-dark/60 font-light mb-8">
+              <h3 className="text-xl md:text-2xl text-staygreen-dark/60 font-light mb-6 md:mb-8">
                 CEO & Lead Climate-Adaptive Crop Genetics Researcher
               </h3>
-              <p className="text-xl text-staygreen-dark/70 font-light leading-relaxed mb-6">
+              <p className="text-lg md:text-xl text-staygreen-dark/70 font-light leading-relaxed mb-6">
                 Leading the scientific and strategic vision of Staygreen, Thomas combines deep expertise in crop genetics with aggressive business acumen.
               </p>
               <p className="text-lg text-staygreen-dark/60 font-light leading-relaxed">

@@ -18,9 +18,9 @@ export default function Footer() {
                     </div>
 
                     {/* Contact & Links */}
-                    <div className="flex flex-col md:items-end justify-start">
-                        <h4 className="text-xl font-medium mb-6">Contact</h4>
-                        <div className="flex flex-col md:items-end space-y-3 text-staygreen-light/80">
+                    <div className="flex flex-col md:items-end justify-start mt-8 md:mt-0">
+                        <h4 className="text-xl font-medium mb-4 md:mb-6">Contact</h4>
+                        <div className="flex flex-col items-start md:items-end space-y-4 md:space-y-3 text-staygreen-light/80">
                             <p>Banjul, The Gambia</p>
                             <a
                                 href="mailto:info@staygreen.gm"
@@ -68,9 +68,9 @@ export default function Footer() {
                 </div>
 
                 {/* Bottom Bar */}
-                <div className="flex flex-col md:flex-row justify-between items-center text-sm text-staygreen-light/50">
-                    <p>&copy; {new Date().getFullYear()} Staygreen Agriculture. All rights reserved.</p>
-                    <div className="flex space-x-6 mt-4 md:mt-0">
+                <div className="flex flex-col md:flex-row justify-between items-center text-xs md:text-sm text-staygreen-light/50 gap-4 md:gap-0">
+                    <p className="text-center md:text-left">&copy; {new Date().getFullYear()} Staygreen Agriculture. All rights reserved.</p>
+                    <div className="flex space-x-6">
                         <Link href="#" className="hover:text-staygreen-light transition-colors">Privacy Policy</Link>
                         <Link href="#" className="hover:text-staygreen-light transition-colors">Terms of Service</Link>
                     </div>
