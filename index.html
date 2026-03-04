@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staygreen | Transforming Gambian Agriculture</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- CSS Circular Loader Overlay -->
+    <div class="loader-overlay">
+        <div class="loader-circle"></div>
+        <div class="loader-text">Staygreen</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <img src="assets/logo.png" alt="Staygreen Logo" class="logo-img" onerror="this.src='https://via.placeholder.com/150x50/322f30/ffffff?text=STAYGREEN'">
+        </div>
+        <ul class="nav-links">
+            <li><a href="#vision">Vision</a></li>
+            <li><a href="#pillars">Pillars</a></li>
+            <li><a href="#strategy">Strategy</a></li>
+            <li><a href="#leadership">Leadership</a></li>
+        </ul>
+        <div class="nav-cta">
+            <a href="#contact" class="btn btn-outline">Connect</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Hero Section (Full Width Video) -->
+        <section class="hero slide-up-section" id="hero">
+            <div class="video-container">
+                <video autoplay loop muted playsinline class="hero-video" poster="assets/hero-poster.jpg">
+                    <source src="assets/hero.mp4" type="video/mp4">
+                    <!-- Placeholder fallback -->
+                    Your browser does not support the video tag.
+                </video>
+                <div class="video-overlay"></div>
+            </div>
+            
+            <div class="container hero-content">
+                <h1 class="hero-title gs-reveal">Cultivating the Future<br>of West Africa</h1>
+                <p class="hero-subtitle gs-reveal delay-1">Transforming The Gambia into a global agricultural export powerhouse through climate-adaptive technology and massive infrastructure.</p>
+                <div class="hero-cta gs-reveal delay-2">
+                    <a href="#vision" class="btn btn-primary">Discover Our Mission</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vision & Mission Section -->
+        <section class="section light-bg slide-up-section" id="vision">
+            <div class="container">
+                <div class="grid grid-2">
+                    <div class="vision-text gs-slide-left">
+                        <h4 class="section-label">The Vision</h4>
+                        <h2 class="section-title">An Agricultural Empire</h2>
+                        <p class="lead-text">Securing the regional food supply while aggressively competing in the global export market.</p>
+                        <p>We are shifting the region from subsistence, rain-fed farming into a highly efficient, tech-enabled, and climate-resilient hub. Our comprehensive approach balances advanced agronomy with bold infrastructure development, creating an ecosystem that uplifts the entire agricultural landscape.</p>
+                    </div>
+                    <div class="vision-image gs-slide-right">
+                        <!-- Square/Half Placeholder -->
+                        <div class="image-wrapper square">
+                            <img src="assets/export.jpg" alt="Agricultural Export" class="parallax-img" onerror="this.src='https://images.unsplash.com/photo-1598514982205-f36b96d1e8d4?q=80&w=1000&auto=format&fit=crop'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Pillars Section -->
+        <section class="section dark-bg slide-up-section" id="pillars">
+            <div class="container">
+                <div class="section-header text-center gs-fade-up">
+                    <h4 class="section-label accent-text">Core Operations</h4>
+                    <h2 class="section-title text-light">The Four Pillars</h2>
+                    <p class="section-desc text-light-muted">A structured, phased approach to revolutionizing farming.</p>
+                </div>
+
+                <div class="pillar-grid">
+                    <!-- Pillar 1 -->
+                    <div class="pillar-card gs-slide-up">
+                        <div class="pillar-img-wrapper">
+                            <img src="assets/lab.jpg" alt="Genetics Lab" onerror="this.src='https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800&auto=format&fit=crop'">
+                        </div>
+                        <div class="pillar-content">
+                            <span class="pillar-num">01</span>
+                            <h3>Climate-Adaptive Genetics</h3>
+                            <p>Engineering drought and heat-resistant seeds tailored for West African climates. Spearheaded by our CEO, this R&D engine develops proprietary strains for custom growing environments.</p>
+                        </div>
+                    </div>
+
+                    <!-- Pillar 2 -->
+                    <div class="pillar-card gs-slide-up delay-1">
+                        <div class="pillar-img-wrapper">
+                            <img src="assets/irrigation.jpg" alt="Irrigation Infrastructure" onerror="this.src='https://images.unsplash.com/photo-1628185012563-71cc7530ce9c?q=80&w=800&auto=format&fit=crop'">
+                        </div>
+                        <div class="pillar-content">
+                            <span class="pillar-num">02</span>
+                            <h3>Infrastructure Engineering</h3>
+                            <p>Moving beyond rain-fed production through 'The 20% Irrigation Initiative'. We are restoring degraded land, managing water at scale, and cultivating safe, sustainable practices.</p>
+                        </div>
+                    </div>
+
+                    <!-- Pillar 3 -->
+                    <div class="pillar-card gs-slide-up">
+                        <div class="pillar-img-wrapper">
+                            <img src="assets/tech.jpg" alt="B2B Tech" onerror="this.src='https://images.unsplash.com/photo-1586771107445-d3af2e85a060?q=80&w=800&auto=format&fit=crop'">
+                        </div>
+                        <div class="pillar-content">
+                            <span class="pillar-num">03</span>
+                            <h3>B2B Farm Services & AI</h3>
+                            <p>Deploying predictive AI for yield and weather forecasting. We provide the financial access, compliance frameworks, and export certifications to unify the regional farming ecosystem.</p>
+                        </div>
+                    </div>
+
+                    <!-- Pillar 4 -->
+                    <div class="pillar-card gs-slide-up delay-1">
+                        <div class="pillar-img-wrapper">
+                            <img src="assets/processing.jpg" alt="Agro-Processing" onerror="this.src='https://images.unsplash.com/photo-1587304675711-209da774ed3e?q=80&w=800&auto=format&fit=crop'">
+                        </div>
+                        <div class="pillar-content">
+                            <span class="pillar-num">04</span>
+                            <h3>Agro-Processing</h3>
+                            <p>Controlling the value chain from seed to finished product. We manufacture consumer goods locally, reducing food waste and making nutrition accessible while scaling global exports.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Market Strategy Section (Full Width Image) -->
+        <section class="section strategy image-bg parallax-section" id="strategy">
+            <!-- Full width background image placeholder -->
+            <div class="bg-image-wrapper">
+                <div class="bg-overlay"></div>
+            </div>
+            <div class="container relative z-10 text-center">
+                <div class="strategy-content gs-fade-up">
+                    <h2 class="section-title text-light">Market Strategy & Execution</h2>
+                    <ul class="strategy-timeline">
+                        <li>
+                            <h4 class="accent-text">Phase 1</h4>
+                            <p>Proof of Concept, Genetics R&D & Tech Consulting Entry</p>
+                        </li>
+                        <li>
+                            <h4 class="accent-text">Phase 2</h4>
+                            <p>Massive Land Acquisition & National Irrigation Push</p>
+                        </li>
+                        <li>
+                            <h4 class="accent-text">Phase 3</h4>
+                            <p>Processing Facilities Construction & Global Export Scaling</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership Section -->
+        <section class="section light-bg slide-up-section" id="leadership">
+            <div class="container">
+                <div class="grid grid-2 align-center">
+                    <div class="leadership-image gs-slide-left">
+                        <div class="image-wrapper portrait relative">
+                            <!-- Circular decoration -->
+                            <div class="circle-decoration"></div>
+                            <img src="assets/ceo.jpg" alt="Thomas Paco Corredera" class="ceo-img relative z-10" onerror="this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=800&auto=format&fit=crop'">
+                        </div>
+                    </div>
+                    <div class="leadership-text gs-slide-right">
+                        <h4 class="section-label">Leadership</h4>
+                        <h2 class="section-title">Thomas Paco Corredera</h2>
+                        <h3 class="ceo-title text-muted">CEO & Lead Climate-Adaptive Crop Genetics Researcher</h3>
+                        <p class="mt-4">Leading the scientific and strategic vision of Staygreen, Thomas combines deep expertise in crop genetics with aggressive business acumen. His focus is directly on engineering the future of West African agriculture—combating climate change through resilient seeds and uncompromising infrastructure development.</p>
+                        
+                        <div class="signature mt-6">
+                            <img src="assets/signature-placeholder.png" alt="Signature" class="signature-img" onerror="this.style.display='none'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer dark-bg" id="contact">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <h2 class="footer-logo">Staygreen</h2>
+                        <p class="text-light-muted mt-4">Transforming The Gambia. Feeding the Future.</p>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Contact</h4>
+                        <p class="text-light-muted">Banjul, The Gambia</p>
+                        <a href="mailto:info@staygreen.gm" class="footer-link">info@staygreen.gm</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p class="text-light-muted">&copy; 2026 Staygreen Agriculture. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Custom Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
